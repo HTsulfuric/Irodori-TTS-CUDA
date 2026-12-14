@@ -1,0 +1,10 @@
+{
+  "gpu": "NVIDIA GeForce RTX 3070",
+  "sm": 86,
+  "multiprocessors": 46,
+  "cublas": 120804,
+  "cudnn": 91002,
+  "model": "Irodori-TTS-v5-Small-RF40",
+  "dispatch_sha256": "f89bc2be3e2a657bc1e796d3d84e3feb4885bb0cfdd2466fd41d1c6c62af5dc6",
+  "glu_sha256": "97ba5d6dd36ea04127f76b4f1eaf5020374a694917ccedb55ddb2d6503716b60"
+}

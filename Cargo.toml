@@ -1,0 +1,28 @@
+[package]
+name = "irodori-cuda"
+version = "0.1.0"
+edition = "2024"
+description = "Rust and CUDA inference for Irodori-TTS v5 Small RF40"
+license = "MIT"
+publish = false
+
+[dependencies]
+sha2 = "0.10"
+hf-hub = { version = "1.0.0", features = ["blocking", "rustls-tls"] }
+getrandom = "0.3"
+anyhow = "1"
+serde_json = "1"
+tokenizers = { version = "0.22", default-features = false, features = ["fancy-regex"] }
+hound = "3.5"
+rustfft = "6"
+safetensors = "0.6"
+half = "2"
+memmap2 = "0.9"
+unicode-normalization = "0.1"
+
+[features]
+default = ["sm86"]
+sm86 = []
+
+[build-dependencies]
+serde_json = "1"

@@ -1,0 +1,716 @@
+pretrained_text_backbone.backbone.embeddings.tok_embeddings.weight [102414, 768] BF16
+pretrained_text_backbone.backbone.embeddings.norm.weight [768] BF16
+pretrained_text_backbone.backbone.layers.0.attn.Wqkv.weight [2304, 768] BF16
+pretrained_text_backbone.backbone.layers.0.attn.Wo.weight [768, 768] BF16
+pretrained_text_backbone.backbone.layers.0.mlp_norm.weight [768] BF16
+pretrained_text_backbone.backbone.layers.0.mlp.Wi.weight [6144, 768] BF16
+pretrained_text_backbone.backbone.layers.0.mlp.Wo.weight [768, 3072] BF16
+pretrained_text_backbone.backbone.layers.1.attn_norm.weight [768] BF16
+pretrained_text_backbone.backbone.layers.1.attn.Wqkv.weight [2304, 768] BF16
+pretrained_text_backbone.backbone.layers.1.attn.Wo.weight [768, 768] BF16
+pretrained_text_backbone.backbone.layers.1.mlp_norm.weight [768] BF16
+pretrained_text_backbone.backbone.layers.1.mlp.Wi.weight [6144, 768] BF16
+pretrained_text_backbone.backbone.layers.1.mlp.Wo.weight [768, 3072] BF16
+pretrained_text_backbone.backbone.layers.2.attn_norm.weight [768] BF16
+pretrained_text_backbone.backbone.layers.2.attn.Wqkv.weight [2304, 768] BF16
+pretrained_text_backbone.backbone.layers.2.attn.Wo.weight [768, 768] BF16
+pretrained_text_backbone.backbone.layers.2.mlp_norm.weight [768] BF16
+pretrained_text_backbone.backbone.layers.2.mlp.Wi.weight [6144, 768] BF16
+pretrained_text_backbone.backbone.layers.2.mlp.Wo.weight [768, 3072] BF16
+pretrained_text_backbone.backbone.layers.3.attn_norm.weight [768] BF16
+pretrained_text_backbone.backbone.layers.3.attn.Wqkv.weight [2304, 768] BF16
+pretrained_text_backbone.backbone.layers.3.attn.Wo.weight [768, 768] BF16
+pretrained_text_backbone.backbone.layers.3.mlp_norm.weight [768] BF16
+pretrained_text_backbone.backbone.layers.3.mlp.Wi.weight [6144, 768] BF16
+pretrained_text_backbone.backbone.layers.3.mlp.Wo.weight [768, 3072] BF16
+pretrained_text_backbone.backbone.layers.4.attn_norm.weight [768] BF16
+pretrained_text_backbone.backbone.layers.4.attn.Wqkv.weight [2304, 768] BF16
+pretrained_text_backbone.backbone.layers.4.attn.Wo.weight [768, 768] BF16
+pretrained_text_backbone.backbone.layers.4.mlp_norm.weight [768] BF16
+pretrained_text_backbone.backbone.layers.4.mlp.Wi.weight [6144, 768] BF16
+pretrained_text_backbone.backbone.layers.4.mlp.Wo.weight [768, 3072] BF16
+pretrained_text_backbone.backbone.layers.5.attn_norm.weight [768] BF16
+pretrained_text_backbone.backbone.layers.5.attn.Wqkv.weight [2304, 768] BF16
+pretrained_text_backbone.backbone.layers.5.attn.Wo.weight [768, 768] BF16
+pretrained_text_backbone.backbone.layers.5.mlp_norm.weight [768] BF16
+pretrained_text_backbone.backbone.layers.5.mlp.Wi.weight [6144, 768] BF16
+pretrained_text_backbone.backbone.layers.5.mlp.Wo.weight [768, 3072] BF16
+pretrained_text_backbone.backbone.layers.6.attn_norm.weight [768] BF16
+pretrained_text_backbone.backbone.layers.6.attn.Wqkv.weight [2304, 768] BF16
+pretrained_text_backbone.backbone.layers.6.attn.Wo.weight [768, 768] BF16
+pretrained_text_backbone.backbone.layers.6.mlp_norm.weight [768] BF16
+pretrained_text_backbone.backbone.layers.6.mlp.Wi.weight [6144, 768] BF16
+pretrained_text_backbone.backbone.layers.6.mlp.Wo.weight [768, 3072] BF16
+pretrained_text_backbone.backbone.layers.7.attn_norm.weight [768] BF16
+pretrained_text_backbone.backbone.layers.7.attn.Wqkv.weight [2304, 768] BF16
+pretrained_text_backbone.backbone.layers.7.attn.Wo.weight [768, 768] BF16
+pretrained_text_backbone.backbone.layers.7.mlp_norm.weight [768] BF16
+pretrained_text_backbone.backbone.layers.7.mlp.Wi.weight [6144, 768] BF16
+pretrained_text_backbone.backbone.layers.7.mlp.Wo.weight [768, 3072] BF16
+pretrained_text_backbone.backbone.layers.8.attn_norm.weight [768] BF16
+pretrained_text_backbone.backbone.layers.8.attn.Wqkv.weight [2304, 768] BF16
+pretrained_text_backbone.backbone.layers.8.attn.Wo.weight [768, 768] BF16
+pretrained_text_backbone.backbone.layers.8.mlp_norm.weight [768] BF16
+pretrained_text_backbone.backbone.layers.8.mlp.Wi.weight [6144, 768] BF16
+pretrained_text_backbone.backbone.layers.8.mlp.Wo.weight [768, 3072] BF16
+pretrained_text_backbone.backbone.layers.9.attn_norm.weight [768] BF16
+pretrained_text_backbone.backbone.layers.9.attn.Wqkv.weight [2304, 768] BF16
+pretrained_text_backbone.backbone.layers.9.attn.Wo.weight [768, 768] BF16
+pretrained_text_backbone.backbone.layers.9.mlp_norm.weight [768] BF16
+pretrained_text_backbone.backbone.layers.9.mlp.Wi.weight [6144, 768] BF16
+pretrained_text_backbone.backbone.layers.9.mlp.Wo.weight [768, 3072] BF16
+pretrained_text_backbone.backbone.layers.10.attn_norm.weight [768] BF16
+pretrained_text_backbone.backbone.layers.10.attn.Wqkv.weight [2304, 768] BF16
+pretrained_text_backbone.backbone.layers.10.attn.Wo.weight [768, 768] BF16
+pretrained_text_backbone.backbone.layers.10.mlp_norm.weight [768] BF16
+pretrained_text_backbone.backbone.layers.10.mlp.Wi.weight [6144, 768] BF16
+pretrained_text_backbone.backbone.layers.10.mlp.Wo.weight [768, 3072] BF16
+pretrained_text_backbone.backbone.layers.11.attn_norm.weight [768] BF16
+pretrained_text_backbone.backbone.layers.11.attn.Wqkv.weight [2304, 768] BF16
+pretrained_text_backbone.backbone.layers.11.attn.Wo.weight [768, 768] BF16
+pretrained_text_backbone.backbone.layers.11.mlp_norm.weight [768] BF16
+pretrained_text_backbone.backbone.layers.11.mlp.Wi.weight [6144, 768] BF16
+pretrained_text_backbone.backbone.layers.11.mlp.Wo.weight [768, 3072] BF16
+pretrained_text_backbone.backbone.layers.12.attn_norm.weight [768] BF16
+pretrained_text_backbone.backbone.layers.12.attn.Wqkv.weight [2304, 768] BF16
+pretrained_text_backbone.backbone.layers.12.attn.Wo.weight [768, 768] BF16
+pretrained_text_backbone.backbone.layers.12.mlp_norm.weight [768] BF16
+pretrained_text_backbone.backbone.layers.12.mlp.Wi.weight [6144, 768] BF16
+pretrained_text_backbone.backbone.layers.12.mlp.Wo.weight [768, 3072] BF16
+pretrained_text_backbone.backbone.layers.13.attn_norm.weight [768] BF16
+pretrained_text_backbone.backbone.layers.13.attn.Wqkv.weight [2304, 768] BF16
+pretrained_text_backbone.backbone.layers.13.attn.Wo.weight [768, 768] BF16
+pretrained_text_backbone.backbone.layers.13.mlp_norm.weight [768] BF16
+pretrained_text_backbone.backbone.layers.13.mlp.Wi.weight [6144, 768] BF16
+pretrained_text_backbone.backbone.layers.13.mlp.Wo.weight [768, 3072] BF16
+pretrained_text_backbone.backbone.layers.14.attn_norm.weight [768] BF16
+pretrained_text_backbone.backbone.layers.14.attn.Wqkv.weight [2304, 768] BF16
+pretrained_text_backbone.backbone.layers.14.attn.Wo.weight [768, 768] BF16
+pretrained_text_backbone.backbone.layers.14.mlp_norm.weight [768] BF16
+pretrained_text_backbone.backbone.layers.14.mlp.Wi.weight [6144, 768] BF16
+pretrained_text_backbone.backbone.layers.14.mlp.Wo.weight [768, 3072] BF16
+pretrained_text_backbone.backbone.layers.15.attn_norm.weight [768] BF16
+pretrained_text_backbone.backbone.layers.15.attn.Wqkv.weight [2304, 768] BF16
+pretrained_text_backbone.backbone.layers.15.attn.Wo.weight [768, 768] BF16
+pretrained_text_backbone.backbone.layers.15.mlp_norm.weight [768] BF16
+pretrained_text_backbone.backbone.layers.15.mlp.Wi.weight [6144, 768] BF16
+pretrained_text_backbone.backbone.layers.15.mlp.Wo.weight [768, 3072] BF16
+pretrained_text_backbone.backbone.layers.16.attn_norm.weight [768] BF16
+pretrained_text_backbone.backbone.layers.16.attn.Wqkv.weight [2304, 768] BF16
+pretrained_text_backbone.backbone.layers.16.attn.Wo.weight [768, 768] BF16
+pretrained_text_backbone.backbone.layers.16.mlp_norm.weight [768] BF16
+pretrained_text_backbone.backbone.layers.16.mlp.Wi.weight [6144, 768] BF16
+pretrained_text_backbone.backbone.layers.16.mlp.Wo.weight [768, 3072] BF16
+pretrained_text_backbone.backbone.layers.17.attn_norm.weight [768] BF16
+pretrained_text_backbone.backbone.layers.17.attn.Wqkv.weight [2304, 768] BF16
+pretrained_text_backbone.backbone.layers.17.attn.Wo.weight [768, 768] BF16
+pretrained_text_backbone.backbone.layers.17.mlp_norm.weight [768] BF16
+pretrained_text_backbone.backbone.layers.17.mlp.Wi.weight [6144, 768] BF16
+pretrained_text_backbone.backbone.layers.17.mlp.Wo.weight [768, 3072] BF16
+pretrained_text_backbone.backbone.layers.18.attn_norm.weight [768] BF16
+pretrained_text_backbone.backbone.layers.18.attn.Wqkv.weight [2304, 768] BF16
+pretrained_text_backbone.backbone.layers.18.attn.Wo.weight [768, 768] BF16
+pretrained_text_backbone.backbone.layers.18.mlp_norm.weight [768] BF16
+pretrained_text_backbone.backbone.layers.18.mlp.Wi.weight [6144, 768] BF16
+pretrained_text_backbone.backbone.layers.18.mlp.Wo.weight [768, 3072] BF16
+pretrained_text_backbone.backbone.layers.19.attn_norm.weight [768] BF16
+pretrained_text_backbone.backbone.layers.19.attn.Wqkv.weight [2304, 768] BF16
+pretrained_text_backbone.backbone.layers.19.attn.Wo.weight [768, 768] BF16
+pretrained_text_backbone.backbone.layers.19.mlp_norm.weight [768] BF16
+pretrained_text_backbone.backbone.layers.19.mlp.Wi.weight [6144, 768] BF16
+pretrained_text_backbone.backbone.layers.19.mlp.Wo.weight [768, 3072] BF16
+pretrained_text_backbone.backbone.layers.20.attn_norm.weight [768] BF16
+pretrained_text_backbone.backbone.layers.20.attn.Wqkv.weight [2304, 768] BF16
+pretrained_text_backbone.backbone.layers.20.attn.Wo.weight [768, 768] BF16
+pretrained_text_backbone.backbone.layers.20.mlp_norm.weight [768] BF16
+pretrained_text_backbone.backbone.layers.20.mlp.Wi.weight [6144, 768] BF16
+pretrained_text_backbone.backbone.layers.20.mlp.Wo.weight [768, 3072] BF16
+pretrained_text_backbone.backbone.layers.21.attn_norm.weight [768] BF16
+pretrained_text_backbone.backbone.layers.21.attn.Wqkv.weight [2304, 768] BF16
+pretrained_text_backbone.backbone.layers.21.attn.Wo.weight [768, 768] BF16
+pretrained_text_backbone.backbone.layers.21.mlp_norm.weight [768] BF16
+pretrained_text_backbone.backbone.layers.21.mlp.Wi.weight [6144, 768] BF16
+pretrained_text_backbone.backbone.layers.21.mlp.Wo.weight [768, 3072] BF16
+pretrained_text_backbone.backbone.layers.22.attn_norm.weight [768] BF16
+pretrained_text_backbone.backbone.layers.22.attn.Wqkv.weight [2304, 768] BF16
+pretrained_text_backbone.backbone.layers.22.attn.Wo.weight [768, 768] BF16
+pretrained_text_backbone.backbone.layers.22.mlp_norm.weight [768] BF16
+pretrained_text_backbone.backbone.layers.22.mlp.Wi.weight [6144, 768] BF16
+pretrained_text_backbone.backbone.layers.22.mlp.Wo.weight [768, 3072] BF16
+pretrained_text_backbone.backbone.layers.23.attn_norm.weight [768] BF16
+pretrained_text_backbone.backbone.layers.23.attn.Wqkv.weight [2304, 768] BF16
+pretrained_text_backbone.backbone.layers.23.attn.Wo.weight [768, 768] BF16
+pretrained_text_backbone.backbone.layers.23.mlp_norm.weight [768] BF16
+pretrained_text_backbone.backbone.layers.23.mlp.Wi.weight [6144, 768] BF16
+pretrained_text_backbone.backbone.layers.23.mlp.Wo.weight [768, 3072] BF16
+pretrained_text_backbone.backbone.layers.24.attn_norm.weight [768] BF16
+pretrained_text_backbone.backbone.layers.24.attn.Wqkv.weight [2304, 768] BF16
+pretrained_text_backbone.backbone.layers.24.attn.Wo.weight [768, 768] BF16
+pretrained_text_backbone.backbone.layers.24.mlp_norm.weight [768] BF16
+pretrained_text_backbone.backbone.layers.24.mlp.Wi.weight [6144, 768] BF16
+pretrained_text_backbone.backbone.layers.24.mlp.Wo.weight [768, 3072] BF16
+pretrained_text_backbone.backbone.final_norm.weight [768] BF16
+text_encoder.projector.weight [512, 768] BF16
+text_encoder.projector.bias [512] BF16
+text_encoder.residual_norm.weight [768] BF16
+text_encoder.residual_up.weight [1024, 768] BF16
+text_encoder.residual_up.bias [1024] BF16
+text_encoder.residual_down.weight [512, 1024] BF16
+text_encoder.residual_down.bias [512] BF16
+speaker_encoder.in_proj.weight [768, 128] BF16
+speaker_encoder.in_proj.bias [768] BF16
+speaker_encoder.blocks.0.attention_norm.weight [768] BF16
+speaker_encoder.blocks.0.attention.wq.weight [768, 768] BF16
+speaker_encoder.blocks.0.attention.wk.weight [768, 768] BF16
+speaker_encoder.blocks.0.attention.wv.weight [768, 768] BF16
+speaker_encoder.blocks.0.attention.wo.weight [768, 768] BF16
+speaker_encoder.blocks.0.attention.gate.weight [768, 768] BF16
+speaker_encoder.blocks.0.attention.q_norm.weight [12, 64] BF16
+speaker_encoder.blocks.0.attention.k_norm.weight [12, 64] BF16
+speaker_encoder.blocks.0.mlp_norm.weight [768] BF16
+speaker_encoder.blocks.0.mlp.w1.weight [1996, 768] BF16
+speaker_encoder.blocks.0.mlp.w2.weight [768, 1996] BF16
+speaker_encoder.blocks.0.mlp.w3.weight [1996, 768] BF16
+speaker_encoder.blocks.1.attention_norm.weight [768] BF16
+speaker_encoder.blocks.1.attention.wq.weight [768, 768] BF16
+speaker_encoder.blocks.1.attention.wk.weight [768, 768] BF16
+speaker_encoder.blocks.1.attention.wv.weight [768, 768] BF16
+speaker_encoder.blocks.1.attention.wo.weight [768, 768] BF16
+speaker_encoder.blocks.1.attention.gate.weight [768, 768] BF16
+speaker_encoder.blocks.1.attention.q_norm.weight [12, 64] BF16
+speaker_encoder.blocks.1.attention.k_norm.weight [12, 64] BF16
+speaker_encoder.blocks.1.mlp_norm.weight [768] BF16
+speaker_encoder.blocks.1.mlp.w1.weight [1996, 768] BF16
+speaker_encoder.blocks.1.mlp.w2.weight [768, 1996] BF16
+speaker_encoder.blocks.1.mlp.w3.weight [1996, 768] BF16
+speaker_encoder.blocks.2.attention_norm.weight [768] BF16
+speaker_encoder.blocks.2.attention.wq.weight [768, 768] BF16
+speaker_encoder.blocks.2.attention.wk.weight [768, 768] BF16
+speaker_encoder.blocks.2.attention.wv.weight [768, 768] BF16
+speaker_encoder.blocks.2.attention.wo.weight [768, 768] BF16
+speaker_encoder.blocks.2.attention.gate.weight [768, 768] BF16
+speaker_encoder.blocks.2.attention.q_norm.weight [12, 64] BF16
+speaker_encoder.blocks.2.attention.k_norm.weight [12, 64] BF16
+speaker_encoder.blocks.2.mlp_norm.weight [768] BF16
+speaker_encoder.blocks.2.mlp.w1.weight [1996, 768] BF16
+speaker_encoder.blocks.2.mlp.w2.weight [768, 1996] BF16
+speaker_encoder.blocks.2.mlp.w3.weight [1996, 768] BF16
+speaker_encoder.blocks.3.attention_norm.weight [768] BF16
+speaker_encoder.blocks.3.attention.wq.weight [768, 768] BF16
+speaker_encoder.blocks.3.attention.wk.weight [768, 768] BF16
+speaker_encoder.blocks.3.attention.wv.weight [768, 768] BF16
+speaker_encoder.blocks.3.attention.wo.weight [768, 768] BF16
+speaker_encoder.blocks.3.attention.gate.weight [768, 768] BF16
+speaker_encoder.blocks.3.attention.q_norm.weight [12, 64] BF16
+speaker_encoder.blocks.3.attention.k_norm.weight [12, 64] BF16
+speaker_encoder.blocks.3.mlp_norm.weight [768] BF16
+speaker_encoder.blocks.3.mlp.w1.weight [1996, 768] BF16
+speaker_encoder.blocks.3.mlp.w2.weight [768, 1996] BF16
+speaker_encoder.blocks.3.mlp.w3.weight [1996, 768] BF16
+speaker_encoder.blocks.4.attention_norm.weight [768] BF16
+speaker_encoder.blocks.4.attention.wq.weight [768, 768] BF16
+speaker_encoder.blocks.4.attention.wk.weight [768, 768] BF16
+speaker_encoder.blocks.4.attention.wv.weight [768, 768] BF16
+speaker_encoder.blocks.4.attention.wo.weight [768, 768] BF16
+speaker_encoder.blocks.4.attention.gate.weight [768, 768] BF16
+speaker_encoder.blocks.4.attention.q_norm.weight [12, 64] BF16
+speaker_encoder.blocks.4.attention.k_norm.weight [12, 64] BF16
+speaker_encoder.blocks.4.mlp_norm.weight [768] BF16
+speaker_encoder.blocks.4.mlp.w1.weight [1996, 768] BF16
+speaker_encoder.blocks.4.mlp.w2.weight [768, 1996] BF16
+speaker_encoder.blocks.4.mlp.w3.weight [1996, 768] BF16
+speaker_encoder.blocks.5.attention_norm.weight [768] BF16
+speaker_encoder.blocks.5.attention.wq.weight [768, 768] BF16
+speaker_encoder.blocks.5.attention.wk.weight [768, 768] BF16
+speaker_encoder.blocks.5.attention.wv.weight [768, 768] BF16
+speaker_encoder.blocks.5.attention.wo.weight [768, 768] BF16
+speaker_encoder.blocks.5.attention.gate.weight [768, 768] BF16
+speaker_encoder.blocks.5.attention.q_norm.weight [12, 64] BF16
+speaker_encoder.blocks.5.attention.k_norm.weight [12, 64] BF16
+speaker_encoder.blocks.5.mlp_norm.weight [768] BF16
+speaker_encoder.blocks.5.mlp.w1.weight [1996, 768] BF16
+speaker_encoder.blocks.5.mlp.w2.weight [768, 1996] BF16
+speaker_encoder.blocks.5.mlp.w3.weight [1996, 768] BF16
+speaker_encoder.blocks.6.attention_norm.weight [768] BF16
+speaker_encoder.blocks.6.attention.wq.weight [768, 768] BF16
+speaker_encoder.blocks.6.attention.wk.weight [768, 768] BF16
+speaker_encoder.blocks.6.attention.wv.weight [768, 768] BF16
+speaker_encoder.blocks.6.attention.wo.weight [768, 768] BF16
+speaker_encoder.blocks.6.attention.gate.weight [768, 768] BF16
+speaker_encoder.blocks.6.attention.q_norm.weight [12, 64] BF16
+speaker_encoder.blocks.6.attention.k_norm.weight [12, 64] BF16
+speaker_encoder.blocks.6.mlp_norm.weight [768] BF16
+speaker_encoder.blocks.6.mlp.w1.weight [1996, 768] BF16
+speaker_encoder.blocks.6.mlp.w2.weight [768, 1996] BF16
+speaker_encoder.blocks.6.mlp.w3.weight [1996, 768] BF16
+speaker_encoder.blocks.7.attention_norm.weight [768] BF16
+speaker_encoder.blocks.7.attention.wq.weight [768, 768] BF16
+speaker_encoder.blocks.7.attention.wk.weight [768, 768] BF16
+speaker_encoder.blocks.7.attention.wv.weight [768, 768] BF16
+speaker_encoder.blocks.7.attention.wo.weight [768, 768] BF16
+speaker_encoder.blocks.7.attention.gate.weight [768, 768] BF16
+speaker_encoder.blocks.7.attention.q_norm.weight [12, 64] BF16
+speaker_encoder.blocks.7.attention.k_norm.weight [12, 64] BF16
+speaker_encoder.blocks.7.mlp_norm.weight [768] BF16
+speaker_encoder.blocks.7.mlp.w1.weight [1996, 768] BF16
+speaker_encoder.blocks.7.mlp.w2.weight [768, 1996] BF16
+speaker_encoder.blocks.7.mlp.w3.weight [1996, 768] BF16
+text_norm.weight [512] BF16
+speaker_norm.weight [768] BF16
+duration_predictor.null_speaker [768] BF16
+duration_predictor.bracket_codes [102414] I8
+duration_predictor.token_input_proj.weight [1024, 512] BF16
+duration_predictor.token_input_proj.bias [1024] BF16
+duration_predictor.token_blocks.0.norm.weight [1024] BF16
+duration_predictor.token_blocks.0.mlp.w1.weight [1024, 1024] BF16
+duration_predictor.token_blocks.0.mlp.w2.weight [1024, 1024] BF16
+duration_predictor.token_blocks.0.mlp.w3.weight [1024, 1024] BF16
+duration_predictor.token_blocks.0.modulation.weight [3072, 768] BF16
+duration_predictor.token_blocks.0.modulation.bias [3072] BF16
+duration_predictor.token_blocks.0.voice_modulation.weight [3072, 512] BF16
+duration_predictor.token_blocks.0.style_modulation.weight [3072, 512] BF16
+duration_predictor.token_blocks.1.norm.weight [1024] BF16
+duration_predictor.token_blocks.1.mlp.w1.weight [1024, 1024] BF16
+duration_predictor.token_blocks.1.mlp.w2.weight [1024, 1024] BF16
+duration_predictor.token_blocks.1.mlp.w3.weight [1024, 1024] BF16
+duration_predictor.token_blocks.1.modulation.weight [3072, 768] BF16
+duration_predictor.token_blocks.1.modulation.bias [3072] BF16
+duration_predictor.token_blocks.1.voice_modulation.weight [3072, 512] BF16
+duration_predictor.token_blocks.1.style_modulation.weight [3072, 512] BF16
+duration_predictor.token_blocks.2.norm.weight [1024] BF16
+duration_predictor.token_blocks.2.mlp.w1.weight [1024, 1024] BF16
+duration_predictor.token_blocks.2.mlp.w2.weight [1024, 1024] BF16
+duration_predictor.token_blocks.2.mlp.w3.weight [1024, 1024] BF16
+duration_predictor.token_blocks.2.modulation.weight [3072, 768] BF16
+duration_predictor.token_blocks.2.modulation.bias [3072] BF16
+duration_predictor.token_blocks.2.voice_modulation.weight [3072, 512] BF16
+duration_predictor.token_blocks.2.style_modulation.weight [3072, 512] BF16
+duration_predictor.token_out_norm.weight [1024] BF16
+duration_predictor.token_out_proj.weight [1, 1024] BF16
+duration_predictor.token_out_proj.bias [1] BF16
+duration_predictor.scope_rate_norm.weight [1024] BF16
+duration_predictor.scope_rate_out_proj.weight [1, 1024] BF16
+duration_predictor.scope_rate_out_proj.bias [1] BF16
+duration_predictor.unit_out_norm.weight [1024] BF16
+duration_predictor.unit_out_proj.weight [1, 1024] BF16
+duration_predictor.unit_out_proj.bias [1] BF16
+in_proj.weight [1280, 32] BF16
+in_proj.bias [1280] BF16
+blocks.0.attention.wq.weight [1280, 1280] BF16
+blocks.0.attention.wk.weight [1280, 1280] BF16
+blocks.0.attention.wv.weight [1280, 1280] BF16
+blocks.0.attention.wk_text.weight [1280, 512] BF16
+blocks.0.attention.wv_text.weight [1280, 512] BF16
+blocks.0.attention.wk_speaker.weight [1280, 768] BF16
+blocks.0.attention.wv_speaker.weight [1280, 768] BF16
+blocks.0.attention.gate.weight [1280, 1280] BF16
+blocks.0.attention.wo.weight [1280, 1280] BF16
+blocks.0.attention.q_norm.weight [20, 64] BF16
+blocks.0.attention.k_norm.weight [20, 64] BF16
+blocks.0.mlp.w1.weight [3680, 1280] BF16
+blocks.0.mlp.w2.weight [1280, 3680] BF16
+blocks.0.mlp.w3.weight [3680, 1280] BF16
+blocks.1.attention.wq.weight [1280, 1280] BF16
+blocks.1.attention.wk.weight [1280, 1280] BF16
+blocks.1.attention.wv.weight [1280, 1280] BF16
+blocks.1.attention.wk_text.weight [1280, 512] BF16
+blocks.1.attention.wv_text.weight [1280, 512] BF16
+blocks.1.attention.wk_speaker.weight [1280, 768] BF16
+blocks.1.attention.wv_speaker.weight [1280, 768] BF16
+blocks.1.attention.gate.weight [1280, 1280] BF16
+blocks.1.attention.wo.weight [1280, 1280] BF16
+blocks.1.attention.q_norm.weight [20, 64] BF16
+blocks.1.attention.k_norm.weight [20, 64] BF16
+blocks.1.mlp.w1.weight [3680, 1280] BF16
+blocks.1.mlp.w2.weight [1280, 3680] BF16
+blocks.1.mlp.w3.weight [3680, 1280] BF16
+blocks.2.attention.wq.weight [1280, 1280] BF16
+blocks.2.attention.wk.weight [1280, 1280] BF16
+blocks.2.attention.wv.weight [1280, 1280] BF16
+blocks.2.attention.wk_text.weight [1280, 512] BF16
+blocks.2.attention.wv_text.weight [1280, 512] BF16
+blocks.2.attention.wk_speaker.weight [1280, 768] BF16
+blocks.2.attention.wv_speaker.weight [1280, 768] BF16
+blocks.2.attention.gate.weight [1280, 1280] BF16
+blocks.2.attention.wo.weight [1280, 1280] BF16
+blocks.2.attention.q_norm.weight [20, 64] BF16
+blocks.2.attention.k_norm.weight [20, 64] BF16
+blocks.2.mlp.w1.weight [3680, 1280] BF16
+blocks.2.mlp.w2.weight [1280, 3680] BF16
+blocks.2.mlp.w3.weight [3680, 1280] BF16
+blocks.3.attention.wq.weight [1280, 1280] BF16
+blocks.3.attention.wk.weight [1280, 1280] BF16
+blocks.3.attention.wv.weight [1280, 1280] BF16
+blocks.3.attention.wk_text.weight [1280, 512] BF16
+blocks.3.attention.wv_text.weight [1280, 512] BF16
+blocks.3.attention.wk_speaker.weight [1280, 768] BF16
+blocks.3.attention.wv_speaker.weight [1280, 768] BF16
+blocks.3.attention.gate.weight [1280, 1280] BF16
+blocks.3.attention.wo.weight [1280, 1280] BF16
+blocks.3.attention.q_norm.weight [20, 64] BF16
+blocks.3.attention.k_norm.weight [20, 64] BF16
+blocks.3.mlp.w1.weight [3680, 1280] BF16
+blocks.3.mlp.w2.weight [1280, 3680] BF16
+blocks.3.mlp.w3.weight [3680, 1280] BF16
+blocks.4.attention.wq.weight [1280, 1280] BF16
+blocks.4.attention.wk.weight [1280, 1280] BF16
+blocks.4.attention.wv.weight [1280, 1280] BF16
+blocks.4.attention.wk_text.weight [1280, 512] BF16
+blocks.4.attention.wv_text.weight [1280, 512] BF16
+blocks.4.attention.wk_speaker.weight [1280, 768] BF16
+blocks.4.attention.wv_speaker.weight [1280, 768] BF16
+blocks.4.attention.gate.weight [1280, 1280] BF16
+blocks.4.attention.wo.weight [1280, 1280] BF16
+blocks.4.attention.q_norm.weight [20, 64] BF16
+blocks.4.attention.k_norm.weight [20, 64] BF16
+blocks.4.mlp.w1.weight [3680, 1280] BF16
+blocks.4.mlp.w2.weight [1280, 3680] BF16
+blocks.4.mlp.w3.weight [3680, 1280] BF16
+blocks.5.attention.wq.weight [1280, 1280] BF16
+blocks.5.attention.wk.weight [1280, 1280] BF16
+blocks.5.attention.wv.weight [1280, 1280] BF16
+blocks.5.attention.wk_text.weight [1280, 512] BF16
+blocks.5.attention.wv_text.weight [1280, 512] BF16
+blocks.5.attention.wk_speaker.weight [1280, 768] BF16
+blocks.5.attention.wv_speaker.weight [1280, 768] BF16
+blocks.5.attention.gate.weight [1280, 1280] BF16
+blocks.5.attention.wo.weight [1280, 1280] BF16
+blocks.5.attention.q_norm.weight [20, 64] BF16
+blocks.5.attention.k_norm.weight [20, 64] BF16
+blocks.5.mlp.w1.weight [3680, 1280] BF16
+blocks.5.mlp.w2.weight [1280, 3680] BF16
+blocks.5.mlp.w3.weight [3680, 1280] BF16
+blocks.6.attention.wq.weight [1280, 1280] BF16
+blocks.6.attention.wk.weight [1280, 1280] BF16
+blocks.6.attention.wv.weight [1280, 1280] BF16
+blocks.6.attention.wk_text.weight [1280, 512] BF16
+blocks.6.attention.wv_text.weight [1280, 512] BF16
+blocks.6.attention.wk_speaker.weight [1280, 768] BF16
+blocks.6.attention.wv_speaker.weight [1280, 768] BF16
+blocks.6.attention.gate.weight [1280, 1280] BF16
+blocks.6.attention.wo.weight [1280, 1280] BF16
+blocks.6.attention.q_norm.weight [20, 64] BF16
+blocks.6.attention.k_norm.weight [20, 64] BF16
+blocks.6.mlp.w1.weight [3680, 1280] BF16
+blocks.6.mlp.w2.weight [1280, 3680] BF16
+blocks.6.mlp.w3.weight [3680, 1280] BF16
+blocks.7.attention.wq.weight [1280, 1280] BF16
+blocks.7.attention.wk.weight [1280, 1280] BF16
+blocks.7.attention.wv.weight [1280, 1280] BF16
+blocks.7.attention.wk_text.weight [1280, 512] BF16
+blocks.7.attention.wv_text.weight [1280, 512] BF16
+blocks.7.attention.wk_speaker.weight [1280, 768] BF16
+blocks.7.attention.wv_speaker.weight [1280, 768] BF16
+blocks.7.attention.gate.weight [1280, 1280] BF16
+blocks.7.attention.wo.weight [1280, 1280] BF16
+blocks.7.attention.q_norm.weight [20, 64] BF16
+blocks.7.attention.k_norm.weight [20, 64] BF16
+blocks.7.mlp.w1.weight [3680, 1280] BF16
+blocks.7.mlp.w2.weight [1280, 3680] BF16
+blocks.7.mlp.w3.weight [3680, 1280] BF16
+blocks.8.attention.wq.weight [1280, 1280] BF16
+blocks.8.attention.wk.weight [1280, 1280] BF16
+blocks.8.attention.wv.weight [1280, 1280] BF16
+blocks.8.attention.wk_text.weight [1280, 512] BF16
+blocks.8.attention.wv_text.weight [1280, 512] BF16
+blocks.8.attention.wk_speaker.weight [1280, 768] BF16
+blocks.8.attention.wv_speaker.weight [1280, 768] BF16
+blocks.8.attention.gate.weight [1280, 1280] BF16
+blocks.8.attention.wo.weight [1280, 1280] BF16
+blocks.8.attention.q_norm.weight [20, 64] BF16
+blocks.8.attention.k_norm.weight [20, 64] BF16
+blocks.8.mlp.w1.weight [3680, 1280] BF16
+blocks.8.mlp.w2.weight [1280, 3680] BF16
+blocks.8.mlp.w3.weight [3680, 1280] BF16
+blocks.9.attention.wq.weight [1280, 1280] BF16
+blocks.9.attention.wk.weight [1280, 1280] BF16
+blocks.9.attention.wv.weight [1280, 1280] BF16
+blocks.9.attention.wk_text.weight [1280, 512] BF16
+blocks.9.attention.wv_text.weight [1280, 512] BF16
+blocks.9.attention.wk_speaker.weight [1280, 768] BF16
+blocks.9.attention.wv_speaker.weight [1280, 768] BF16
+blocks.9.attention.gate.weight [1280, 1280] BF16
+blocks.9.attention.wo.weight [1280, 1280] BF16
+blocks.9.attention.q_norm.weight [20, 64] BF16
+blocks.9.attention.k_norm.weight [20, 64] BF16
+blocks.9.mlp.w1.weight [3680, 1280] BF16
+blocks.9.mlp.w2.weight [1280, 3680] BF16
+blocks.9.mlp.w3.weight [3680, 1280] BF16
+blocks.10.attention.wq.weight [1280, 1280] BF16
+blocks.10.attention.wk.weight [1280, 1280] BF16
+blocks.10.attention.wv.weight [1280, 1280] BF16
+blocks.10.attention.wk_text.weight [1280, 512] BF16
+blocks.10.attention.wv_text.weight [1280, 512] BF16
+blocks.10.attention.wk_speaker.weight [1280, 768] BF16
+blocks.10.attention.wv_speaker.weight [1280, 768] BF16
+blocks.10.attention.gate.weight [1280, 1280] BF16
+blocks.10.attention.wo.weight [1280, 1280] BF16
+blocks.10.attention.q_norm.weight [20, 64] BF16
+blocks.10.attention.k_norm.weight [20, 64] BF16
+blocks.10.mlp.w1.weight [3680, 1280] BF16
+blocks.10.mlp.w2.weight [1280, 3680] BF16
+blocks.10.mlp.w3.weight [3680, 1280] BF16
+blocks.11.attention.wq.weight [1280, 1280] BF16
+blocks.11.attention.wk.weight [1280, 1280] BF16
+blocks.11.attention.wv.weight [1280, 1280] BF16
+blocks.11.attention.wk_text.weight [1280, 512] BF16
+blocks.11.attention.wv_text.weight [1280, 512] BF16
+blocks.11.attention.wk_speaker.weight [1280, 768] BF16
+blocks.11.attention.wv_speaker.weight [1280, 768] BF16
+blocks.11.attention.gate.weight [1280, 1280] BF16
+blocks.11.attention.wo.weight [1280, 1280] BF16
+blocks.11.attention.q_norm.weight [20, 64] BF16
+blocks.11.attention.k_norm.weight [20, 64] BF16
+blocks.11.mlp.w1.weight [3680, 1280] BF16
+blocks.11.mlp.w2.weight [1280, 3680] BF16
+blocks.11.mlp.w3.weight [3680, 1280] BF16
+out_norm.weight [1280] BF16
+out_proj.weight [32, 1280] BF16
+out_proj.bias [32] BF16
+mods3 [20, 12, 2, 3, 3, 1, 1280] BF16
+steps3 [20] F32
+mods1 [20, 12, 2, 3, 1, 1, 1280] BF16
+steps1 [20] F32
+enc.w0 [64, 1, 7] BF16
+enc.b0 [64] BF16
+enc.act0 [64] BF16
+enc.w1 [64, 64, 7] BF16
+enc.b1 [64] BF16
+enc.act1 [64] BF16
+enc.w2 [64, 64, 1] BF16
+enc.b2 [64] BF16
+enc.act2 [64] BF16
+enc.w3 [64, 64, 7] BF16
+enc.b3 [64] BF16
+enc.act3 [64] BF16
+enc.w4 [64, 64, 1] BF16
+enc.b4 [64] BF16
+enc.act4 [64] BF16
+enc.w5 [64, 64, 7] BF16
+enc.b5 [64] BF16
+enc.act5 [64] BF16
+enc.w6 [64, 64, 1] BF16
+enc.b6 [64] BF16
+enc.act6 [64] BF16
+enc.w7 [128, 64, 4] BF16
+enc.b7 [128] BF16
+enc.act7 [128] BF16
+enc.w8 [128, 128, 7] BF16
+enc.b8 [128] BF16
+enc.act8 [128] BF16
+enc.w9 [128, 128, 1] BF16
+enc.b9 [128] BF16
+enc.act9 [128] BF16
+enc.w10 [128, 128, 7] BF16
+enc.b10 [128] BF16
+enc.act10 [128] BF16
+enc.w11 [128, 128, 1] BF16
+enc.b11 [128] BF16
+enc.act11 [128] BF16
+enc.w12 [128, 128, 7] BF16
+enc.b12 [128] BF16
+enc.act12 [128] BF16
+enc.w13 [128, 128, 1] BF16
+enc.b13 [128] BF16
+enc.act13 [128] BF16
+enc.w14 [256, 128, 16] BF16
+enc.b14 [256] BF16
+enc.act14 [256] BF16
+enc.w15 [256, 256, 7] BF16
+enc.b15 [256] BF16
+enc.act15 [256] BF16
+enc.w16 [256, 256, 1] BF16
+enc.b16 [256] BF16
+enc.act16 [256] BF16
+enc.w17 [256, 256, 7] BF16
+enc.b17 [256] BF16
+enc.act17 [256] BF16
+enc.w18 [256, 256, 1] BF16
+enc.b18 [256] BF16
+enc.act18 [256] BF16
+enc.w19 [256, 256, 7] BF16
+enc.b19 [256] BF16
+enc.act19 [256] BF16
+enc.w20 [256, 256, 1] BF16
+enc.b20 [256] BF16
+enc.act20 [256] BF16
+enc.w21 [512, 256, 20] BF16
+enc.b21 [512] BF16
+enc.act21 [512] BF16
+enc.w22 [512, 512, 7] BF16
+enc.b22 [512] BF16
+enc.act22 [512] BF16
+enc.w23 [512, 512, 1] BF16
+enc.b23 [512] BF16
+enc.act23 [512] BF16
+enc.w24 [512, 512, 7] BF16
+enc.b24 [512] BF16
+enc.act24 [512] BF16
+enc.w25 [512, 512, 1] BF16
+enc.b25 [512] BF16
+enc.act25 [512] BF16
+enc.w26 [512, 512, 7] BF16
+enc.b26 [512] BF16
+enc.act26 [512] BF16
+enc.w27 [512, 512, 1] BF16
+enc.b27 [512] BF16
+enc.act27 [512] BF16
+enc.w28 [1024, 512, 24] BF16
+enc.b28 [1024] BF16
+enc.act28 [1024] BF16
+enc.w29 [1024, 1024, 3] BF16
+enc.b29 [1024] BF16
+enc.w30 [64, 1024, 1] BF16
+enc.b30 [64] BF16
+dec.w0 [1024, 32, 1] BF16
+dec.b0 [1024] BF16
+dec.w1 [1536, 1024, 7] BF16
+dec.b1 [1536] BF16
+dec.act0 [1536] BF16
+dec.w2 [1536, 768, 24] BF16
+dec.b2 [768] BF16
+dec.act1 [768] BF16
+dec.w3 [768, 768, 7] BF16
+dec.b3 [768] BF16
+dec.act2 [768] BF16
+dec.w4 [768, 768, 1] BF16
+dec.b4 [768] BF16
+dec.act3 [768] BF16
+dec.w5 [768, 768, 7] BF16
+dec.b5 [768] BF16
+dec.act4 [768] BF16
+dec.w6 [768, 768, 1] BF16
+dec.b6 [768] BF16
+dec.act5 [768] BF16
+dec.w7 [768, 768, 7] BF16
+dec.b7 [768] BF16
+dec.act6 [768] BF16
+dec.w8 [768, 768, 1] BF16
+dec.b8 [768] BF16
+dec.act7 [768] BF16
+dec.w9 [768, 384, 20] BF16
+dec.b9 [384] BF16
+dec.act8 [384] BF16
+dec.w10 [384, 384, 7] BF16
+dec.b10 [384] BF16
+dec.act9 [384] BF16
+dec.w11 [384, 384, 1] BF16
+dec.b11 [384] BF16
+dec.act10 [384] BF16
+dec.w12 [384, 384, 7] BF16
+dec.b12 [384] BF16
+dec.act11 [384] BF16
+dec.w13 [384, 384, 1] BF16
+dec.b13 [384] BF16
+dec.act12 [384] BF16
+dec.w14 [384, 384, 7] BF16
+dec.b14 [384] BF16
+dec.act13 [384] BF16
+dec.w15 [384, 384, 1] BF16
+dec.b15 [384] BF16
+dec.act14 [384] BF16
+dec.w16 [384, 192, 16] BF16
+dec.b16 [192] BF16
+dec.act15 [192] BF16
+dec.w17 [192, 192, 7] BF16
+dec.b17 [192] BF16
+dec.act16 [192] BF16
+dec.w18 [192, 192, 1] BF16
+dec.b18 [192] BF16
+dec.act17 [192] BF16
+dec.w19 [192, 192, 7] BF16
+dec.b19 [192] BF16
+dec.act18 [192] BF16
+dec.w20 [192, 192, 1] BF16
+dec.b20 [192] BF16
+dec.act19 [192] BF16
+dec.w21 [192, 192, 7] BF16
+dec.b21 [192] BF16
+dec.act20 [192] BF16
+dec.w22 [192, 192, 1] BF16
+dec.b22 [192] BF16
+dec.act21 [192] BF16
+dec.w23 [192, 96, 4] BF16
+dec.b23 [96] BF16
+dec.act22 [96] BF16
+dec.w24 [96, 96, 7] BF16
+dec.b24 [96] BF16
+dec.act23 [96] BF16
+dec.w25 [96, 96, 1] BF16
+dec.b25 [96] BF16
+dec.act24 [96] BF16
+dec.w26 [96, 96, 7] BF16
+dec.b26 [96] BF16
+dec.act25 [96] BF16
+dec.w27 [96, 96, 1] BF16
+dec.b27 [96] BF16
+dec.act26 [96] BF16
+dec.w28 [96, 96, 7] BF16
+dec.b28 [96] BF16
+dec.act27 [96] BF16
+dec.w29 [96, 96, 1] BF16
+dec.b29 [96] BF16
+dec.act28 [96] BF16
+dec.w30 [1, 96, 7] BF16
+dec.b30 [1] BF16
+carrier.main.0.conv.weight [32, 1, 3, 3] F32
+carrier.main.0.conv.bias [32] F32
+carrier.main.0.gate.weight [32, 1, 3, 3] F32
+carrier.main.0.gate.bias [32] F32
+carrier.main.0.bn.weight [32] F32
+carrier.main.0.bn.bias [32] F32
+carrier.main.0.bn.running_mean [32] F32
+carrier.main.0.bn.running_var [32] F32
+carrier.main.1.conv.weight [32, 32, 3, 3] F32
+carrier.main.1.conv.bias [32] F32
+carrier.main.1.gate.weight [32, 32, 3, 3] F32
+carrier.main.1.gate.bias [32] F32
+carrier.main.1.bn.weight [32] F32
+carrier.main.1.bn.bias [32] F32
+carrier.main.1.bn.running_mean [32] F32
+carrier.main.1.bn.running_var [32] F32
+carrier.main.2.conv.weight [32, 32, 3, 3] F32
+carrier.main.2.conv.bias [32] F32
+carrier.main.2.gate.weight [32, 32, 3, 3] F32
+carrier.main.2.gate.bias [32] F32
+carrier.main.2.bn.weight [32] F32
+carrier.main.2.bn.bias [32] F32
+carrier.main.2.bn.running_mean [32] F32
+carrier.main.2.bn.running_var [32] F32
+carrier.linear.weight [1024, 5] F32
+carrier.linear.bias [1024] F32
+embed.main.0.conv.weight [96, 96, 3, 3] F32
+embed.main.0.conv.bias [96] F32
+embed.main.0.gate.weight [96, 96, 3, 3] F32
+embed.main.0.gate.bias [96] F32
+embed.main.0.bn.weight [96] F32
+embed.main.0.bn.bias [96] F32
+embed.main.0.bn.running_mean [96] F32
+embed.main.0.bn.running_var [96] F32
+embed.main.1.conv.weight [96, 96, 3, 3] F32
+embed.main.1.conv.bias [96] F32
+embed.main.1.gate.weight [96, 96, 3, 3] F32
+embed.main.1.gate.bias [96] F32
+embed.main.1.bn.weight [96] F32
+embed.main.1.bn.bias [96] F32
+embed.main.1.bn.running_mean [96] F32
+embed.main.1.bn.running_var [96] F32
+embed.main.2.conv.weight [96, 96, 3, 3] F32
+embed.main.2.conv.bias [96] F32
+embed.main.2.gate.weight [96, 96, 3, 3] F32
+embed.main.2.gate.bias [96] F32
+embed.main.2.bn.weight [96] F32
+embed.main.2.bn.bias [96] F32
+embed.main.2.bn.running_mean [96] F32
+embed.main.2.bn.running_var [96] F32
+embed.main.3.conv.weight [1, 96, 1, 1] F32
+embed.main.3.conv.bias [1] F32
+embed.main.3.gate.weight [1, 96, 1, 1] F32
+embed.main.3.gate.bias [1] F32
+embed.main.3.bn.weight [1] F32
+embed.main.3.bn.bias [1] F32
+embed.main.3.bn.running_mean [1] F32
+embed.main.3.bn.running_var [1] F32
+sinc48000 [147, 1, 174] F32
+sinc44100 [160, 1, 161] F32
+window [4096] F32

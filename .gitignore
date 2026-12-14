@@ -1,0 +1,14 @@
+/target/
+/cuda/device/target/
+/cuda/device/irodori_device.*
+/cuda/cuda-rust/
+/models/
+*.safetensors
+*.pth
+*.pt
+*.ckpt
+*.cubin
+*.wav
+*.pcm
+.env
+*.part

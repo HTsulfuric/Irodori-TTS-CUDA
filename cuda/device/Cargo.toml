@@ -1,0 +1,11 @@
+[package]
+name = "irodori-device"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+publish = false
+
+[dependencies]
+cuda-device = { path = "../cuda-rust/cuda-oxide/crates/cuda-device" }
+cuda-host = { path = "../cuda-rust/cuda-oxide/crates/cuda-host" }
+cuda-core = { path = "../cuda-rust/cuda-core" }
