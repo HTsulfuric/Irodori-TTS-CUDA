@@ -12,7 +12,7 @@
 
 ## 初回起動
 
-[ビルド](../README.md)後、ハードリンクとファイルロックが使えるローカルのLinuxファイルシステムを用意します。Hubキャッシュとモデル用ディレクトリが同じファイルシステムの場合、空の状態から元データ約4.83 GiBと変換済みパック約1.51 GiBを保存します。ビルドとXetの一時領域には別途空き容量が必要です。WSLではLinux側のホームディレクトリなどが使えます。
+[ビルド](SETUP.md#ビルドする)後、ハードリンクとファイルロックが使えるローカルのLinuxファイルシステムを用意します。Hubキャッシュとモデル用ディレクトリが同じファイルシステムの場合、空の状態から元データ約4.83 GiBと変換済みパック約1.51 GiBを保存します。ビルドとXetの一時領域には別途空き容量が必要です。WSLではLinux側のホームディレクトリなどが使えます。
 
 ```bash
 BIN=./target/release/irodori-cuda
@@ -38,6 +38,8 @@ BIN=./target/release/irodori-cuda
 取得だけを先に実行し、通信せずに変換・合成できます。取得のみのコマンドはCUDAを初期化しませんが、実行ファイルの共有ライブラリは必要です。
 
 ```bash
+BIN=./target/release/irodori-cuda
+REF=./speaker.wav
 "$BIN" download models
 "$BIN" prepare --offline models
 "$BIN" --offline --models models "$REF" '今日は早かったね。' 39101 offline.pcm
